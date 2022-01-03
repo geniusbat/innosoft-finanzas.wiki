@@ -9,3 +9,5 @@ Seguido con un "/" y una descripción clara y concisa de lo que se ha hecho.
 
 Ejemplo:
 git commit -m "feature/ Se añadieron las operaciones CRUD básicas a la base de datos."
+
+Se recomienda hacer uso de la voz pasiva.
