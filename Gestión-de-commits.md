@@ -8,6 +8,6 @@ Para ello primero se denomina el tipo de commit que es:
 Seguido con un "/" y una descripción clara y concisa de lo que se ha hecho.
 
 Ejemplo:
-git commit -m "feature/ Se añadieron las operaciones CRUD básicas a la base de datos."
+git commit -m "feature/ Añadir las operaciones CRUD básicas a la base de datos."
 
-Se recomienda hacer uso de la voz pasiva.
+Se debe hacer uso del verbo infinitivo, para que el mensaje del commit describe que hace ese commit.
