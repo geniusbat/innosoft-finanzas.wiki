@@ -1,1 +1,1 @@
-Welcome to the innosoft-finanzas wiki!
+https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues
