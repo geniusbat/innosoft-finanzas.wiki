@@ -1,1 +1,1 @@
-https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues
+[https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues]
