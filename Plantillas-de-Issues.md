@@ -1,4 +1,4 @@
-Al crear las issues deberán ser añadidas desde el "issue board" del proyecto. Las issues pueden estar asignadas o no a un desarrollador. En cualquier caso, se debe comenzar con la etiqueta "to do", además de indicar si es una funcionalidad opcional (etiqueta "optional"), de alta prioridad (etiqueta "important"). 
+Al crear las issues deberán ser añadidas desde el "issue board" del proyecto. Las issues pueden estar asignadas o no a un desarrollador. En cualquier caso, se debe comenzar con la etiqueta "to do", además de indicar si es una funcionalidad opcional (etiqueta "optional"), de alta prioridad (etiqueta "important") o algo que requiere ser arreglado (error).
 
 Además se debe describir:
 -Módulo: El módulo al que pertenece la issue
