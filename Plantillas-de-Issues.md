@@ -8,4 +8,4 @@ Además se debe describir:
 
 -Descripción: Detallada y concisa del problema y/o lo que se plantea crear o actualizar. En caso de que tenga la etiqueta "error" se deberá explicar lo que pasa, lo que debería ocurrir y el estado del entorno de trabajo (y condiciones que generen el error).
 
-A la hora de trabajar con una issue, se debe crear una rama con un nombre parecido a la issue original.
+A la hora de trabajar con una issue, se debe crear una rama con un nombre parecido a la issue original. Esta rama será creada por cualquier desarrollador en el momento en el que se comience con dicha issue, siendo el desarrollador cualquiera que se quede libre de trabajo.
