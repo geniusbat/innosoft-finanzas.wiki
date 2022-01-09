@@ -43,5 +43,10 @@
 > Se acuerdan por escrito las normas para la realización de commits y la gestión de issues y cambios, de las que ya se había hablado para no registrado en un documento. Se reparten más tareas como el despliegue continuo en Heroku y Docker, mejoras de la integración continua y reparto de todo tipos de pruebas, así como de prescindir de la API inicialmente planificada.
 
 
+### Reunión 5 (09/01/2022). Reunión tras finalizar proyecto, preparación M3.
 
+* Asistentes: Todos los miembros.
+* Resultados de la reunión:
+
+> Se ha realizado una revisión general de todo el proyecto, y se ha decidido cómo será la presentación durante la defensa del M3. Se ha procedido a grabar el vídeo de la presentación y a rellenar el formulario a entregar de forma previa a la defensa del M3. Finalmente se han resuelto todas las dudas que teníamos en grupo de cara a la defensa del M3.
 
