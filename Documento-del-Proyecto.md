@@ -308,12 +308,12 @@ Con ello ya tendremos el mensaje de commit siguiendo la plantilla establecida, y
 git push
 ```
 
-#### Pull request a master
+#### 7. Pull request a master
 Para la integración del cambio con el resto de los miembros del grupo, se deberán subir los cambios a la rama master, creando previamente un pull request. Antes de realizar la pull request, se debe comprobar que el commit realizado a la rama realiza un build de forma correcta, en caso contrario se deberá solucionar el problema antes de hacer merge a master. Cumplido esto, desde github solicitaremos una nueva pull request de los cambios realizados en la rama anteriormente usada con destino master.
 
 Una vez creado el pull request, se debe pedir a algún desarrollador que revise y acepte los cambios. Una vez hecho esto, y aceptada la pull request, se volverá a realizar la comprobación mediante integración continua, haciendo esta vez un deploy, desplegando a heroku y el build, esta vez en rama master. Si algo falla se deberá volver atrás y solucionar el problema antes de volver a solicitar un nuevo merge a master.
 
-#### Finalización de la issue
+#### 8. Finalización de la issue
 Una vez se encuentre toda la funcionalidad integrada en master y funcional en heroku, se pasará la issue a "Finished", poniendo además la etiqueta "done" en dicha issue, quitando previamente la etiqueta "in progress".
 
 ###  Conclusiones
