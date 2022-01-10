@@ -1,5 +1,15 @@
 # Innosoft Finanzas
 
+###  Miembros del Equipo:
+| Nombre | Implicación |
+| ------------- | ------------- |
+| Diego Manuel Gil Losa | 10 |
+| Javier Gutierrez Falcon | 10 |
+| Gonzalo Lallena Alva | 10 |
+| Gustavo Molina Aguilera | 10 |
+| Víctor Monteseirin Puig | 10 |
+
+
 ###  Documentación del Equipo: 
 
 [Gestión de Issues](https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues)
