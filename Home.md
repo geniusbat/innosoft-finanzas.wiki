@@ -9,6 +9,9 @@
 | Gustavo Molina Aguilera | 10 |
 | Víctor Monteseirin Puig | 10 |
 
+### Documentación del Proyecto:
+
+[Indicadores del proyecto](https://github.com/geniusbat/innosoft-finanzas/wiki/Indicadores-del-proyecto)
 
 ###  Documentación del Equipo: 
 
