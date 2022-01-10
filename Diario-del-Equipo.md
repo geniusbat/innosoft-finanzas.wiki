@@ -9,16 +9,24 @@
 * Javier Gutiérrez Falcón
 * Guillermo Martín Sotelo
 
+# Resumen del total de reuniones empleadas en el equipo
+
+* Total de reuniones: 5
+* Total de reuniones presenciales: 1
+* Total de reuniones virtuales: 4
+* Total de tiempo empleado en reuniones presenciales: 1.5 mins
+* Total de tiempo empleado en reuniones virtuales: 8.5 horas
+
 ## Actas de las reuniones
 
-### Reunión 1 (27/10/2021). Reunión Inicial, acuerdo de proyecto.
+### Reunión 1 2021-01. Reunión Inicial, acuerdo de proyecto.
 
 * Asistentes: Todos los miembros.
 * Resultados de la reunión:
 
 > Se acuerda realizar el proyecto innosoft, en concreto en crear una aplicación para gestionar las finanzas de las jornadas partiendo como idea general del almacenamiento de las facturas y control de los productos comprados durante las jornadas.
 
-### Reunión 2 (24/11/2021). Reunión reparto de tareas de forma concreta.
+### Reunión 2 2021-02. Reunión reparto de tareas de forma concreta.
 
 * Asistentes: Todos los miembros.
 * Resultados de la reunión:
@@ -27,7 +35,7 @@
 
 > También se establecieron las primeras tareas de cada uno de esos módulos.
 
-### Reunión 3 (08/12/2021). Reunión de seguimiento del estado de las tareas y preparación para el M2.
+### Reunión 3 2021-03. Reunión de seguimiento del estado de las tareas y preparación para el M2.
 
 * Asistentes: Todos los miembros.
 * Resultados de la reunión:
@@ -35,7 +43,7 @@
 > Se acuerdan algunos pequeños cambios en algunas tareas y se reparten algunas tareas de integración para presentar en el M2.
 
 
-### Reunión 4 (26/12/2021). Reunión importante tras el M2.
+### Reunión 4 2021-04. Reunión importante tras el M2.
 
 * Asistentes: Todos los miembros.
 * Resultados de la reunión:
@@ -43,7 +51,7 @@
 > Se acuerdan por escrito las normas para la realización de commits y la gestión de issues y cambios, de las que ya se había hablado para no registrado en un documento. Se reparten más tareas como el despliegue continuo en Heroku y Docker, mejoras de la integración continua y reparto de todo tipos de pruebas, así como de prescindir de la API inicialmente planificada.
 
 
-### Reunión 5 (09/01/2022). Reunión tras finalizar proyecto, preparación M3.
+### Reunión 5 2021-05. Reunión tras finalizar proyecto, preparación M3.
 
 * Asistentes: Todos los miembros.
 * Resultados de la reunión:
