@@ -13,7 +13,7 @@ Da herramientas a los administradores del sistema, principalmente sirve para ges
 ####  Usuarios: 
 Establece los modelos de usuarios, además de permitir el registro, login y credenciales a través de cookies.
 
-+
+```
 class Roles(models.TextChoices):
         NA = "NA","NADA"
         MB = "MB","MIEMBRO"
@@ -28,7 +28,7 @@ class Usuario(models.Model):
 
     def __str__(self):
         return self.uvus
-+
+```
 
 ####  Inventario: 
 Establece los modelos de productos, además de permitir la gestión de la base de datos para añadir, modificar y eliminar productos.
