@@ -216,7 +216,8 @@ En PyCharm, vamos a File -> Open y elegimos el directorio "innosoft-finanzas/inn
 
 En PyCharm, accedemos a Run/Debug Configurations, debemos tener configurada la ejecución del sistema de la siguiente forma:
 
-Environment variables: PYTHONUNBUFFERED=1;DJANGO_SETTINGS_MODULE=innosoftFinanzas.settings Python interpreter: Project Default (Python 3.8 (innosoftFinanzas)) ../innosoft-finanzas/innosoftFinanzas/venv/bin/python (o bien podemos seleccionar una instalación que tengamos en nuestra máquina de python 3.8)
+- Environment variables: PYTHONUNBUFFERED=1;DJANGO_SETTINGS_MODULE=innosoftFinanzas.settings
+- Python interpreter: Project Default (Python 3.8 (innosoftFinanzas)) ../innosoft-finanzas/innosoftFinanzas/venv/bin/python (o bien podemos seleccionar una instalación que tengamos en nuestra máquina de python 3.8)
 
 Con un terminal en /innosoft-finanzas/innosoftFinanzas instalamos las dependencias del sistema:
 
