@@ -170,6 +170,8 @@ Los tests unitarios y CRUD se localizan en cada módulo al que están relacionad
 ###  Entorno de Desarrollo
 
 ###  Ejercicio de Propuesta de Cambio
+Una propuesta muy interesante sería crear un módulo de sugerencias, con el cual los participantes y usuarios pueden realizar peticiones de mejora además de reportar errores.
+También resultaría interesante poder automatizar la eliminación de necesidades cuando productos relacionados a la necesidad entraran en la base de datos.
 
 ###  Conclusiones
 El trabajo, a pesar de no alcanzar el nivel que habríamos deseado, nos ha servido para aprender y aplicar las lecciones teóricas de la asignatura, además de haber tenido un buen desarrollo teniendo en cuenta el tiempo disponible.
