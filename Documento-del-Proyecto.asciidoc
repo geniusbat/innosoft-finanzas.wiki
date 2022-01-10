@@ -10,12 +10,31 @@ Está dividido en diferentes módulos, cada uno destinado a una funcionalidad:
 ####  Administrador: 
 Da herramientas a los administradores del sistema, principalmente sirve para gestionar los usuarios.
 
--Usuarios: Establece los modelos de usuarios, además de permitir el registro, login y credenciales a través de cookies.
+####  Usuarios: 
+Establece los modelos de usuarios, además de permitir el registro, login y credenciales a través de cookies.
 
--Inventario: Establece los modelos de productos, además de permitir la gestión de la base de datos para añadir, modificar y eliminar productos.
++class Roles(models.TextChoices):
+        NA = "NA","NADA"
+        MB = "MB","MIEMBRO"
+        CD = "CD","COORDINADOR"
+        PR = "PR","PROFESOR"
+        SU = "SU","SUPERUSER"
 
--Necesidades: Establece los modelos de necesidades, además de permitir la gestión de la base de datos para añadir, modificar y necesidades.
--SeleniumTests: Establece los diferentes tests visuales para todos los módulos de la aplicación.
+class Usuario(models.Model):
+    rol = models.CharField(choices=Roles.choices,default=Roles.NA.name,max_length=2)
+    uvus = models.CharField(max_length=10)
+    passwordHash = models.IntegerField()
+
+    def __str__(self):
+        return self.uvus+
+
+####  Inventario: 
+Establece los modelos de productos, además de permitir la gestión de la base de datos para añadir, modificar y eliminar productos.
+
+####  Necesidades:
+Establece los modelos de necesidades, además de permitir la gestión de la base de datos para añadir, modificar y necesidades.
+####  SeleniumTests: 
+Establece los diferentes tests visuales para todos los módulos de la aplicación.
 
 
 *Las necesidades son "necesidades" de productos, emitidas por otros comités, indicando que ese producto se requiere en inventario.
