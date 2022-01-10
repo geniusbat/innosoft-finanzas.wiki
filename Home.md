@@ -1,4 +1,5 @@
 # Innosoft Finanzas
+Este repositorio pertenece al grupo innosoft-finanzas correspondiente al proyecto innosoft 2021/22. Este proyecto está conformado por :
 
 ###  Miembros del Equipo:
 | Nombre | Implicación |
