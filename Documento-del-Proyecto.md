@@ -233,8 +233,88 @@ Donde A son los usuarios y X el ratio de generación de usuarios.
 Nota: A veces dará error 500 en handleLogin o handleRegistration. Esto es normal, ya que no puedes logearte con un usuario no existente o registrar un usuario ya registrado (estas pruebas se han mantenido así ya que siguen resultando carga para el servidor".
 
 ###  Ejercicio de Propuesta de Cambio
-Una propuesta muy interesante sería crear un módulo de sugerencias, con el cual los participantes y usuarios pueden realizar peticiones de mejora además de reportar errores.
-También resultaría interesante poder automatizar la eliminación de necesidades cuando productos relacionados a la necesidad entraran en la base de datos.
+Una propuesta muy interesante sería crear un módulo de sugerencias, con el cual los participantes y usuarios pueden realizar peticiones de mejora además de permitir a los usuarios reportar errores.
+
+#### 1. Creación de la issue
+En primer lugar se procede a la creación de una tarea según la [plantilla de issues](https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues) del proyecto, generando una issue que como título tenga "Creación del módulo de sugerencias", y como descripción una descripción detallada sobre las funcionalidades que debe tener esta tarea. Esta issue estará inicialmente en la tarjeta "To Do", con la misma etiqueta colocada en la issue.
+
+#### 2. Asignación de la issue
+En el momento en el que un desarrollador se quede libre, se asignará dicha tarea para realizarla, o también podría asignarse desde un primer momento en caso de que dicho desarrollador ya estuviera libre en el momento de crear la tarea o previamente se hubiera acordado verbalmente en una reunión que este desarrollador sería quien implementase dicha funcionalidad. Una vez que la tarea se encuentre asignada, este desarrollador debe crear una nueva rama destinada a la realización de esta tarea.
+
+#### 3. Clonación del repositorio y acceso a rama
+En el momento en el que se comienza a realizar la tarea, además de pasar la issue a "In progress" y eliminando la etiqueta "to do" de la tarea añadiendo posteriormente la etiqueta "in progress", el desarrollador deberá clonarse el repositorio en su sistema en caso que no lo posea ya realizando el siguiente comando en la localización donde se desee alojar el repositorio local:
+
+```
+git clone https://github.com/geniusbat/innosoft-finanzas.git innosoft-finanzas
+```
+
+De esta forma tendremos el repositorio en una carpeta llamada "innosoft-finanzas". Una vez realizado esto, entramos en el directorio y ejecutamos el siguiente comando para cambiar de rama:
+
+```
+git checkout nombreRama
+```
+
+Con esto ya estaremos en la rama correcta para implementar el cambio
+
+#### 4. Implementación
+Para la implementación usaremos el entorno virtual que viene clonado desde el repositorio, en nuestro caso, al usar pycharm, nos crea un entorno virtual desde cero de forma automática, ambas opciones son válidas.
+
+Una vez nos encontremos usando el entorno virtual de python se procederá a la implementación de la funcionalidad. Esta implementación requerirá de nuevos modelos para las sugerencias y reportes de errores dentro de la base de datos, nuevas funciones y vistas. Durante la implementación se realizarán pruebas informales para comprobar que el código que se está generando es correcto y no genera fallos en la aplicación.
+
+Para poder hacer las pruebas informales y comprobar el funcionamiento de la implementación deberemos realizar una migración previa o cada vez que hagamos un cambio en los modelos con estos comandos:
+
+```
+python manage.py makemigrations
+python manage.py migrate
+```
+
+Crear un super usuario en caso de que no exista uno ya con el comando:
+
+```
+python manage.py createsuperuser
+```
+
+Tras realizar estas operaciones, podremos desplegar en local con el siguiente comando:
+
+```
+python manage.py runserver
+```
+
+#### 5. Tests automáticos de la funcionalidad
+Una vez se finalice la funcionalidad a implementar se crearan tests unitarios para el nuevo módulo. En este caso, también se añadirán vistas, por lo que también se deben realizar tests visuales de Selenium para cubrir el CRUD de la nueva funcionalidad.
+
+Una vez implementados los nuevos tests, comprobaremos que funcionan todos ejecutando el siguiente comando:
+
+```
+python manage.py test sugerencias seleniumTests
+```
+
+#### 6. Commit y push de la implementación
+Una vez implementado el cambio, deberemos hacer commit a la rama actual en la que nos encontramos. En este caso en el que hemos añadido nuevos ficheros en la aplicación, requeriremos añadir al stage primeramente para que estos ficheros se incluyan en el commit ejecutando el siguiente comando:
+
+```
+git add .
+```
+
+Una vez se añaden todos los ficheros, realizamos un commit, siguiendo las indicaciones de la [gestión de commits](https://github.com/geniusbat/innosoft-finanzas/wiki/Gesti%C3%B3n-de-commits) del proyecto, ejecutando el siguiente comando:
+
+```
+git commit -m "Añadida la opción 'Feature/Creación del módulo de sugerencias"
+```
+
+Con ello ya tendremos el mensaje de commit siguiendo la plantilla establecida, y tras esto haremos simplemente un push:
+
+```
+git push
+```
+
+#### Pull request a master
+Para la integración del cambio con el resto de los miembros del grupo, se deberán subir los cambios a la rama master, creando previamente un pull request. Antes de realizar la pull request, se debe comprobar que el commit realizado a la rama realiza un build de forma correcta, en caso contrario se deberá solucionar el problema antes de hacer merge a master. Cumplido esto, desde github solicitaremos una nueva pull request de los cambios realizados en la rama anteriormente usada con destino master.
+
+Una vez creado el pull request, se debe pedir a algún desarrollador que revise y acepte los cambios. Una vez hecho esto, y aceptada la pull request, se volverá a realizar la comprobación mediante integración continua, haciendo esta vez un deploy, desplegando a heroku y el build, esta vez en rama master. Si algo falla se deberá volver atrás y solucionar el problema antes de volver a solicitar un nuevo merge a master.
+
+#### Finalización de la issue
+Una vez se encuentre toda la funcionalidad integrada en master y funcional en heroku, se pasará la issue a "Finished", poniendo además la etiqueta "done" en dicha issue, quitando previamente la etiqueta "in progress".
 
 ###  Conclusiones
 El trabajo, a pesar de no alcanzar el nivel que habríamos deseado, nos ha servido para aprender y aplicar las lecciones teóricas de la asignatura, además de haber tenido un buen desarrollo teniendo en cuenta el tiempo disponible.
