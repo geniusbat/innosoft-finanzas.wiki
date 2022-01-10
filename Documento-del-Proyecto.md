@@ -166,6 +166,9 @@ Los tests unitarios y CRUD se localizan en cada módulo al que están relacionad
 
 
 ###  Visión Global del Proceso de Desarrollo
+
+
+###  Entorno de Desarrollo
 Sistema Operativo: Ubuntu Desktop en su versión 20.04.3 LTS.
 
 Entorno de desarrollo: PyCharm en su version 2021.3.1. Para Ejecutarlo nos movemos a la ubicación del archivo bin y ejecutamos ./pycharm.sh
@@ -197,14 +200,10 @@ Para correr la imagen creada: docker-compose up
 Ahora podremos acceder a la web desde "localhost:8000".
 
 Para realizar los tests de carga: locust --headless --users A --spawn-rate X -H "http://127.0.0.1:8000/"
+
 Donde A son los usuarios y X el ratio de generación de usuarios.
 
-*
-
-
-
-
-###  Entorno de Desarrollo
+Nota: A veces dará error 500 en handleLogin o handleRegistration. Esto es normal, ya que no puedes logearte con un usuario no existente o registrar un usuario ya registrado (estas pruebas se han mantenido así ya que siguen resultando carga para el servidor".
 
 ###  Ejercicio de Propuesta de Cambio
 Una propuesta muy interesante sería crear un módulo de sugerencias, con el cual los participantes y usuarios pueden realizar peticiones de mejora además de reportar errores.
