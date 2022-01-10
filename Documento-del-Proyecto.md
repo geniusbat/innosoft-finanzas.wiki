@@ -226,7 +226,11 @@ python -m pip install --upgrade pip
 
 pip install -r requirements.txt
 ```
-A continuación ejecutamos las migraciones: ./manage.py makemigrations
+A continuación ejecutamos las migraciones
+
+```
+./manage.py makemigrations
+```
 Ejecutamos el proyecto con el botón verde de play de la barra superior
 
 #### Ejecutar los tests unitarios y visuales
