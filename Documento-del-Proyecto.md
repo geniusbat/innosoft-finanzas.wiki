@@ -9,6 +9,21 @@
 
 ##  Resumen Ejecutivo
 
+Nuestro proyecto se llama innosoft-finanzas y hemos desarrollado una app para la gestión de las finanzas de las jornadas. Incluyendo: gestión de usuarios, productos y necesidades.
+Con todo se espera proveer de un sistema en el cual los miembros de los diferentes comités pudieran dejar por aquello que fueran necesitando durante la preparación y el transcurso de las jornadas. Y una adquiridos los productos pedidos, dejarlos descritos e incluidos en la base de datos del sistema para en el futuro poder analizar esos datos y sacar un balance económico de las jornadas.
+Para llevar a cabo la implementación del sistema hemos usado el sistema operativo Ubuntu o Windows, entorno de desarrollo Visual Studio o PyCharm a elección del desarrollador, para el despliegue Docker, para el despliegue en la nube Heroku y entre otras cosas para la gestión de la base de datos SQLite. Toda la implementación ha sido testeada con prueba unitarias, de modelo, de carga y visuales (haciendo uso de selenium). Además se han hecho pruebas manuales de casos de errores comunes, que por nuestra experiencia pasada conocíamos. Unos ejemplos de estas pruebas manuales serían: comprobación del correcto funcionamiento del navbar, errores en los botones debido al comportamiento responsive de DataTable, o la comprobación exhaustiva final de todos los enlaces de la aplicación para prevenir a la una redirección indeseada por copiar y pegar.
+El proyecto ha ido evolucionando con el tiempo, en las primeras reuniones se pensó que funcionalidad podría ser útil crear para las jornadas y se pensó en un sistema de facturas para las compras realizadas durante las jornadas. Al ser dos miembros del grupo parte del equipo de finanzas de las jornadas, esta idea inicial evolucionó a registro de los productos de las jornadas, con la idea de tener un inventario que incluso pase de año en año para poder reutilizar materiales, o para simplemente poder hacer un balance final de cuantos productos se han obtenido y cual ha sido su coste.
+Tras esto fuimos pensando en como añadir más funcionales al sistema que lo enriquecieran, como un buen sistema de gestión de usuario, o la inclusión de una funcionalidad de necesidades para que el equipo financiero pudiera tener control de aquello que se necesita, y una vez adquirido por parte de este equipo o por parte de otro, registrarlo en el inventario.
+También se pensó en añadir una funcionalidad de sugerencias en la cual cualquier usuario registrado, podría transmitir problemas encontrados o nuevas sugerencias para mejoras del sistema o para la rápida corrección de errores.
+Aunque finalmente esta parte no se pudo realizar y el sistema finalmente decidido contiene, la gestión de usuarios, productos (inventario) y necesidades.
+
+Para la gestión del proyecto hemos utilizado GitHub, Con una estrategia de commits [Gestión de Issues](https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues), basado en las buenas prácticas aprendidas en clase, estrategia de gestión de las diferentes incidencias o issue que se han creado durante el desarrollo del sistema [Gestión de Commits](https://github.com/geniusbat/innosoft-finanzas/wiki/Gesti%C3%B3n-de-commits), una gestión de rama y los merge request a la rama master (considerada rama ‘release’ del proyecto) [Gestión de Ramas y MRs](https://github.com/geniusbat/innosoft-finanzas/wiki/Gesti%C3%B3n-de-ramas-y-pol%C3%ADticas-de-Merge-Requests),  y la creación del diario del equipo del proyecto [Diario del Equipo](https://github.com/geniusbat/innosoft-finanzas/wiki/Diario-del-Equipo), de se han ido añadiendo las reuniones formales que hemos ido realizando durante el desarrollo del proyecto.
+
+Además hemos hecho uso de Git Actions para la integración continua, incluyendo dos apartados: 
+
+* Build: para asegurar la correcta construcción, migración y testeo de la aplicación.
+* Deploy: para el despliegue de la misma en Heroku. Este último solo se realiza cuando se sube un incremento (completo) a la rama master.
+
 ###  Descripción del Sistema
 El sistema se llama "innosoft-finanzas" en una aplicación web desarrollada con Django con el objetivo de ayudar los diferentes procesos de gestión de inventario del comité de finanzas para las jornadas Innosoft.
 
