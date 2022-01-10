@@ -1,5 +1,5 @@
 # Innosoft Finanzas
-Este repositorio pertenece al grupo innosoft-finanzas correspondiente al proyecto innosoft 2021/22. Este proyecto está conformado por :
+Este repositorio pertenece al grupo innosoft-finanzas correspondiente al proyecto innosoft 2021/22. Este proyecto está conformado por.
 
 ###  Miembros del Equipo:
 | Nombre | Implicación |
@@ -10,7 +10,8 @@ Este repositorio pertenece al grupo innosoft-finanzas correspondiente al proyect
 | Gustavo Molina Aguilera | 10 |
 | Víctor Monteseirin Puig | 10 |
 
-### Documentación del Proyecto:
+### Documento del Proyecto:
+[Documento del Proyecto] https://github.com/egc-veleta/decide/wiki/Documento-del-proyecto-2
 
 [Indicadores del proyecto](https://github.com/geniusbat/innosoft-finanzas/wiki/Indicadores-del-proyecto)
 
