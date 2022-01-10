@@ -29,4 +29,6 @@ Este repositorio pertenece al grupo innosoft-finanzas correspondiente al proyect
 ###  Enlaces:
 
 [Enlace a Heroku](https://innosoft-finanzas-egc.herokuapp.com/)
+[Repositorio del código](https://github.com/geniusbat/innosoft-finanzas)
+[Issue Board](https://github.com/geniusbat/innosoft-finanzas/projects/1)
 
