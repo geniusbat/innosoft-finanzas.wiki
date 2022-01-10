@@ -235,9 +235,17 @@ Ejecutamos el proyecto con el botón verde de play de la barra superior
 
 #### Ejecutar los tests unitarios y visuales
 
-Instalamos Selenium para ejecutar los tests: pip install selenium
+Instalamos Selenium para ejecutar los tests
 
-Instalamos Chromedriver: sudo apt install chromium-browser chromium-chromedriver
+```
+pip install selenium
+```
+
+Instalamos Chromedriver
+
+```
+sudo apt install chromium-browser chromium-chromedriver
+```
 
 Para ejecutar los tests ejecutamos el comando 
 
