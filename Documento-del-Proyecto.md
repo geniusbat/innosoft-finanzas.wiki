@@ -71,10 +71,46 @@ Establece los diferentes tests visuales para todos los módulos de la aplicació
 
 
 
-Templates: Las templates se almacenan en una carpeta llamada "Templates" en root. Dentro, habrá una carpeta para cada módulo, donde se guardarán los htmls que las vistas usarán. En "Templates" hay una carpeta llamada "base", que establece las templates básicas de las cuales las demás heredarán (para así reducir la duplicidad de código). Las interfaz se implementó en 
+####  Templates: 
+Las templates se almacenan en una carpeta llamada "Templates" en root. Dentro, habrá una carpeta para cada módulo, donde se guardarán los htmls que las vistas usarán. En "Templates" hay una carpeta llamada "base", que establece las templates básicas de las cuales las demás heredarán (para así reducir la duplicidad de código). 
+'''
+<!DOCTYPE html>
+<html>
+<head>
+    <link type="text/css" rel="stylesheet"
+         href="https://unpkg.com/bootstrap/dist/css/bootstrap.min.css" />
+    <link type="text/css" rel="stylesheet"
+         href="https://unpkg.com/bootstrap-vue@latest/dist/bootstrap-vue.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <!-- <script src="https://use.fontawesome.com/f89af62674.js"></script> -->
+    {% block head %}
+        <title>Base</title>
+    {% endblock head %}
+</head>
+<body style="background: linear-gradient(200deg, rgba(40,162,167,0.9136029411764706) 0%, rgba(214,237,238,1) 50%, rgba(255,255,255,1) 100%);">
+
+    {% block navBar %}
+        {% include "baseTemplates/navBar.html" %}
+    {% endblock navBar %}
+
+    {% block header %}
+        <h1>Base template!</h1>
+    {% endblock header %}
+
+    <div class="container-fluid">
+    {% block content %}
+        <p>You should fill this template with something!</p>
+        <a>It's alright if you dont</a>
+    {% endblock content %}
+    </div>
+
+</body>
+</html>
+'''
 
 
-Tests: Los tests unitarios y CRUD se localizan en cada módulo al que están relacionados. Los tests visuales, realizados a través de Selenium, se encuentran en su propio módulo, las pruebas de carga se encuentra en "locustfile.py" en root.
+####  Tests: 
+Los tests unitarios y CRUD se localizan en cada módulo al que están relacionados. Los tests visuales, realizados a través de Selenium, se encuentran en su propio módulo, las pruebas de carga se encuentra en "locustfile.py" en root.
 
 
 
