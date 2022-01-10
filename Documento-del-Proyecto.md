@@ -8,13 +8,9 @@ El sistema se llama "innosoft-finanzas" en una aplicación web desarrollada con 
 Está dividido en diferentes módulos, cada uno destinado a una funcionalidad: 
 
 -Administrador: Da herramientas a los administradores del sistema, principalmente sirve para gestionar los usuarios.
-
 -Usuarios: Establece los modelos de usuarios, además de permitir el registro, login y credenciales a través de cookies.
-
 -Inventario: Establece los modelos de productos, además de permitir la gestión de la base de datos para añadir, modificar y eliminar productos.
-
 -Necesidades: Establece los modelos de necesidades, además de permitir la gestión de la base de datos para añadir, modificar y necesidades.
-
 -SeleniumTests: Establece los diferentes tests visuales para todos los módulos de la aplicación.
 
 
