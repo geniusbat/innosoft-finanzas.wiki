@@ -11,7 +11,7 @@ Este repositorio pertenece al grupo innosoft-finanzas correspondiente al proyect
 | Víctor Monteseirin Puig | 10 |
 
 ### Documento del Proyecto:
-[Documento del Proyecto](https://github.com/egc-veleta/decide/wiki/Documento-del-proyecto-2)
+[Documento del Proyecto](https://github.com/geniusbat/innosoft-finanzas/wiki/Documento-del-Proyecto)
 
 ###  Documentación del Equipo: 
 
