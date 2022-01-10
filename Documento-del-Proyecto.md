@@ -196,7 +196,7 @@ Los tests unitarios y CRUD se localizan en cada módulo al que están relacionad
 
 
 ###  Entorno de Desarrollo
-Ubuntu
+####Ubuntu
 
 Algunos miembros del equipo han optado por usar una instalación de Ubuntu en una partición del disco duro. Los demás han empleado una máquina virtual a través del hipervisor Oracle VM VirtualBox. Para un desempeño adecuado de la máquina virtual se recomienda asignar al menos 6GB de memoria RAM y crear una unidad de almacenamiento de tamaño fijo de 20GB.
 
@@ -222,7 +222,7 @@ pip install -r requirements.txt
 A continuación ejecutamos las migraciones: ./manage.py makemigrations
 Ejecutamos el proyecto con el botón verde de play de la barra superior
 
-Ejecutar los tests
+####Ejecutar los tests unitarios y visuales
 
 Instalamos Selenium para ejecutar los tests: pip install selenium
 
@@ -234,7 +234,7 @@ Para ejecutar los tests de un módulo concreto: ./manage.py test nombre_del_mód
 
 Para ejecutar los tests visuales ejecutamos ./manage.py seleniumTests
 
-Desplegar en Docker
+####Desplegar en Docker
 
 Para crear la imagen de la aplicación se hace: docker-compose build
 
@@ -242,7 +242,7 @@ Para correr la imagen creada: docker-compose up
 
 Ahora podremos acceder a la web en el navegador con la url "localhost:8000".
 
-Ejecutar los tests de carga
+####Ejecutar los tests de carga
 
 Para lanzar los tests de carga: locust --headless --users A --spawn-rate X -H "http://127.0.0.1:8000/"
 
@@ -250,7 +250,7 @@ Donde A son los usuarios y X el ratio de generación de usuarios.
 
 A veces dará error 500 en handleLogin o handleRegistration. Esto es normal, ya que no puedes logearte con un usuario no existente o registrar un usuario ya registrado (estas pruebas se han mantenido así ya que siguen resultando carga para el servidor".
 
-Configurar el entorno de desarrollo en Windows
+####Configurar el entorno de desarrollo en Windows
 
 Algunos miembros del equipo han configurado el proyecto en windows, el proceso es similar: se instala PyCharm, se hace git clone del repositorio en la carpeta donde lo queramos tener, se abre la carpeta del proyecto en PyCharm, se configura la ejecución del sistema con Python 3.8, se ejecuta ./manage.py makemigrations, se ejecuta el proyecto a través de la interfaz de PyCharm, y se accede a la aplicación en el navegador.
 
