@@ -166,6 +166,43 @@ Los tests unitarios y CRUD se localizan en cada módulo al que están relacionad
 
 
 ###  Visión Global del Proceso de Desarrollo
+Sistema Operativo: Ubuntu Desktop en su versión 20.04.3 LTS.
+
+Entorno de desarrollo: PyCharm en su version 2021.3.1. Para Ejecutarlo nos movemos a la ubicación del archivo bin y ejecutamos ./pycharm.sh
+
+Estando en la carpeta donde queremos que esté nuestro repositorio local ejecutamos git clone https://github.com/geniusbat/innosoft-finanzas.git
+
+En PyCharm, vamos a File -> Open y elegimos el directorio "innosoft-finanzas/innosoftFinanzas"
+
+En PyCharm, accedemos a Run/Debug Configurations, debemos tener configurada la ejecución del sistema de la siguiente forma: 
+
+Environment variables: PYTHONUNBUFFERED=1;DJANGO_SETTINGS_MODULE=innosoftFinanzas.settings
+Python interpreter: Project Default (Python 3.8 (innosoftFinanzas)) ../innosoft-finanzas/innosoftFinanzas/venv/bin/python
+(o bien podemos seleccionar una instalación que tengamos en nuestra máquina de python 3.8)
+
+Con un terminal en /innosoft-finanzas/innosoftFinanzas: ./manage.py makemigrations
+
+Ejecutar el proyecto con el botón de la barra superior
+
+Para ejecutar los tests: ./manage.py test
+
+Para ejecutar los tests de un módulo concreto: ./manage.py test nombre_del_modulo
+
+Para ejecutar los tests visuales: ./manage.py seleniumTests
+
+Para crear la imagen de la aplicación se hace: docker-compose build
+
+Para correr la imagen creada: docker-compose up
+
+Ahora podremos acceder a la web desde "localhost:8000".
+
+Para realizar los tests de carga: locust --headless --users A --spawn-rate X -H "http://127.0.0.1:8000/"
+Donde A son los usuarios y X el ratio de generación de usuarios.
+
+*
+
+
+
 
 ###  Entorno de Desarrollo
 
