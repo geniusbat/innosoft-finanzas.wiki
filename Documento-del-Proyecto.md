@@ -29,17 +29,46 @@ class Usuario(models.Model):
     def __str__(self):
         return self.uvus
 ```
+Se hace uso del enum "Roles" para definir los diferentes roles posibles en usuarios de la aplicación. NA es un usuario no registrado, MB es un miembro del equipo de Innosoft, CD es un coordinador o presidente, PR es el profesor que lidera las jornadas y SU son los administradores del sistema (alumnos y profesores con mayor acceso a la aplicación).
 
 ####  Inventario: 
 Establece los modelos de productos, además de permitir la gestión de la base de datos para añadir, modificar y eliminar productos.
+```
+class Categoria(models.Model):
+    categoria = models.CharField(max_length=70)
+
+class Producto(models.Model):
+    nombre= models.CharField(max_length=80)
+    categoria = models.ForeignKey(Categoria, related_name='categorias', on_delete=models.CASCADE)
+    unidades = models.IntegerField()
+    valorMonetario = models.FloatField()
+    descripcion = models.TextField()
+
+    def __str__(self):
+        return self.nombre
+```
+Se permite la creación de categorías de productos para así dejar que los encargados tengan mayor capacidad de decisión y personalización.
 
 ####  Necesidades:
 Establece los modelos de necesidades, además de permitir la gestión de la base de datos para añadir, modificar y necesidades.
+*Las necesidades son "necesidades" de productos, emitidas por otros comités, indicando que ese producto se requiere en inventario.
+```
+class Comite(models.Model):
+    comite = models.CharField(max_length=70, unique=True)
+
+class Necesidad(models.Model):
+    nombre= models.CharField(max_length=80)
+    cantidadNecesitada= models.IntegerField()
+    comite= models.ForeignKey(Comite, on_delete=models.CASCADE)
+    descripcion = models.TextField()
+
+    def __str__(self):
+        return self.nombre
+```
+Se permite la creación de nuevos comités (como ejemplo, en las jornadas Innosoft de 2021-2022 se creó el comité COVID y virtualización).
 ####  SeleniumTests: 
 Establece los diferentes tests visuales para todos los módulos de la aplicación.
 
-
-*Las necesidades son "necesidades" de productos, emitidas por otros comités, indicando que ese producto se requiere en inventario.
 
 
 Templates: Las templates se almacenan en una carpeta llamada "Templates" en root. Dentro, habrá una carpeta para cada módulo, donde se guardarán los htmls que las vistas usarán. En "Templates" hay una carpeta llamada "base", que establece las templates básicas de las cuales las demás heredarán (para así reducir la duplicidad de código). Las interfaz se implementó en 
