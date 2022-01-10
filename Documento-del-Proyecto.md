@@ -194,6 +194,54 @@ Los tests unitarios y CRUD se localizan en cada módulo al que están relacionad
 
 ###  Visión Global del Proceso de Desarrollo
 
+El proceso a la hora de desarrollar el proyecto de innosoft-finanzas estaba dividido en: creación, desarrollo, testeo, Integración, revisión y opcionalmente corrección, estas fases dependen de la incidencia en la que se encuentre trabajando el desarrollador en cada momento de dicha implementación. En las funciones de creación, desarrollo y testeo, se creará una issue que seguirá unas normas explicadas más adelante y se creará una rama para dicha issue. La revisión se realiza una vez se ha subido los cambios a la rama en la que el desarrollador estaba trabajando y solicita el merge request , entonces otro miembro del equipo debe realizar la fase de revisión. A continuación, una explicación más detallada del proceso paso a paso.
+
+#### Se comienza con la Creación de Solicitud de cambio (puede ser de feature o update o fix) en caso de ser de feature :
+Esta parte es la que da comienzo al proceso de desarrollo de una nueva función o modulo. Se comienza con informar al equipo de trabajo de que nueva función desea implementarse y ellos proceden a aceptar o rechazar dicha implementación después prosiguen con la fase. En esta fase se debe crear una issue a través de la plantilla de incidencias y siguiendo las indicaciones que se encuentran en este enlace: https://github.com/geniusbat/innosoft-finanzas/wiki/Plantillas-de-Issues. Esta solicitud de cambio se deberá trasladar a través de las distintas columnas existentes en el tablero Kanban según avance en las fases y debe comenzar en ’ To do ‘.
+
+Creación de solicitud de cambio ( update/ ) :
+Esta fase es la que da comienzo al proceso de desarrollo de un cambio. En esta fase no es obligatorio añadir una issue en caso de que no se añada ningún extra a la funcionalidad original, en caso de que se quiera realizar un incremento de funcionalidades pues se creara una issue siguiendo la plantilla anteriormente mencionada , en caso de que se realice como se planeo originalmente se tiene trabajar en la rama de dicha issue, si no se debe crear una nueva issue y su respectiva nueva rama.  Esta solicitud de cambio se deberá trasladar a través de las distintas columnas existentes en el tablero Kanban según avance en las fases y debe comenzar en ’ To do‘
+
+Creación de solicitud de cambio ( fix/ ) :
+ Si a la hora de realizar la revisión hay problemas , La persona encargada de la revisión deberá crear un issue donde le pide al desarrollador que soluciona el problema y explica dicho problema , también empieza en ‘To do ‘ del tablero Kanban.
+
+#### Desarrollo del cambio
+Cuando se inicia esta fase se debe ir al tablero Kanban donde debe seleccionar la issue de Solicitud de cambio que desea empezar a desarrollar del apartado ‘To Do’ y moverlo a ‘ In progres ‘. Tras esto es cuando se crean la rama a partir de master  o en caso de ser una update puede ser a partir de la rama de la issue original pero es recomendable en dicho caso hacer pull de master con frecuencia . Esta rama debe tener un nombre muy parecido o idéntico a la issue del que se origina. Se deberá seguir la plantilla de gestión de ramas y políticas de Merge Requests explicadas en el siguiente enlace : https://github.com/geniusbat/innosoft-finanzas/wiki/Gesti%C3%B3n-de-ramas-y-pol%C3%ADticas-de-Merge-Requests.
+
+Ahora ya comenzaría el desarrollo comenzando por un git clone “urlRepositorio” si no disponía de del repositorio clonado en local. En caso de que si lo disponga haga un git checkout nuevarama o git switch nuevarama  y en caso de ser una rama ya existente que ya tenga en local un git pull para actualizar en local los cambios surgidos en el repositorio remoto.
+
+Una vez realizado la implementación del código y configurado el sistema local , se procede a realizar cambios y sus susodichos commits, que deben seguir la plantilla que esta en el enlace a continuación : https://github.com/geniusbat/innosoft-finanzas/wiki/Gesti%C3%B3n-de-commits, hay que remarcar con ‘feature/’ a la hora de hacer un commit de una nueva funcionalidad , si se desea hacer un incremento de una parte ya existente hay que recalcar con ‘update/’  y en caso de ser necesario una corrección esta remarcada escribiendo:’fix/’ , en todos estos casos ,estas commits van seguidos de  una descripción clara y concisa de lo que se ha hecho. 
+
+#### Testeo
+Se crean tests unitarios , tests de modelo y con la herramienta de Selenium tests visuales (Interfaz) y con la herramienta de locust  tests de carga, la creación de tests  tienen su propia issue y rama , tanto la issue como el commit siguen las plantillas mencionadas anteriormente.
+
+#### Integración
+Cada vez que ocurría un merge en master, el que revisara la merge request más el creador de la rama se encargan de actualizar su master local 
+y probar que toda la aplicación funciona.
+
+En caso de que la aplicación no funcione, la rama master se revierte a su estado anterior y se procede a arreglar los posibles errores que hayan originado la integración.
+
+Todo este proceso no requiere de generación de issues a menos que se vaya a encargar alguien a los dos responsables anteriormente mencionados.
+Si todo funciona correctamente se procede a comprobar que se desplegó correctamente en Heroku y se da por finalizada la integración de módulos.
+
+#### Revisión
+ El desarrollador hace merge request a master. Alguien revisa la petición, en caso de que haya conflictos le pide al desarrollador que las solucione. Y una vez se realiza ya el merge se puede pasar finalmente a done la issue en el tablero Kanban.
+
+####  Ejemplo
+1) Creación de la issue desde el tablero, usando la plantilla establecida (módulo, descripción, etiquetas important, optional...) y le asigna como mínimo la etiqueta "to do".
+
+2) El desarrollador asignado a la issue crea la rama y empieza a trabajar, mueve la issue a la sección "in progress" y actualiza la etiqueta de la issue a "in progress".
+
+3) Conforme el desarrollador trabaje realiza los commits con la plantilla establecida (feature, update o fix y mensaje del commit).
+
+4) Cuando el desarrollador ha terminado, realiza las pruebas automatizadas y se asegura que el código funciona además  se comprueba que el build del git actions se ejecuta correctamente sin errores.
+
+5) El desarrollador hace merge request a master.
+
+6) Alguien revisa la petición, en caso de conflictos le pide al desarrollador que las solucione.
+
+7) Se realiza el merge y se asegura que no falla la rama master, comprobando con tests automatizados y mirando si se desplegó en Heroku.
+
 
 ###  Entorno de Desarrollo
 #### Ubuntu
