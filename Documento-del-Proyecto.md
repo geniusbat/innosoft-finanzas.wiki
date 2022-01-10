@@ -175,3 +175,5 @@ También resultaría interesante poder automatizar la eliminación de necesidade
 
 ###  Conclusiones
 El trabajo, a pesar de no alcanzar el nivel que habríamos deseado, nos ha servido para aprender y aplicar las lecciones teóricas de la asignatura, además de haber tenido un buen desarrollo teniendo en cuenta el tiempo disponible.
+
+También cabría destacar la capacidad de colaboración de nuestro equipo. Siempre que surgía alguna duda o problema, se ha recurrido a la comunicación para su resolución, haciéndolo todo mucho más manejable. Por ello, pensamos que se ha realizado una buena labor en general durante el tiempo de trabajo del grupo y que se han mejorado las soft-skills.
